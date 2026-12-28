@@ -8,4 +8,4 @@ A simple website about digital identity, its risks and safety tips.
 - script.js
 
 ## Live Website
-https://musfirah0000.github.io/Project_Group3_Digital-Identity-Website/
+https://waliyya123.github.io/Project_Group3_Digital-Identity-Website/
